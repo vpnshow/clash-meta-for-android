@@ -6,12 +6,17 @@
 
 Clash Meta for Android（CMFA）是使用 Mihomo 内核的 Android 客户端。基本流程是导入配置、选中配置和节点、允许 VPN 连接，再通过实际请求验证。支持的协议和参数取决于应用携带的内核版本。
 
-| 核对项 | 说明 |
-| --- | --- |
-| 平台 | Android；按发行页选择兼容的系统版本与 CPU 架构 |
-| 版本范围 | 截图为既有界面示例；本次未逐版本安装实测，菜单以当前发行版为准 |
-| 导入格式 | Clash/Mihomo YAML 配置或对应订阅链接 |
-| 权限 | 首次连接允许 Android VPN；后台运行受系统电池策略影响 |
+<a name="clash-meta-android-get-subscription-url"></a>
+
+## 第一步：获取订阅地址
+
+登录机场用户中心，复制 **Clash/Mihomo 格式的订阅地址**。安装 CMFA 后，可[从 URL 导入订阅配置](#clash-meta-android-import-subscription)。
+
+复制地址前可关闭浏览器自动翻译，避免链接被改写。
+
+✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+
+按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
 
 <a name="clash-meta-android-download"></a>
 
@@ -21,20 +26,16 @@ Clash Meta for Android（CMFA）是使用 Mihomo 内核的 Android 客户端。�
 
 基于 mihomo 内核开发，支持 V2Ray、Trojan、Shadowsocks(R)、Socks 等多种代理协议，适合对速度、稳定性和隐私要求较高的用户。
 
+| 核对项 | 说明 |
+| --- | --- |
+| 平台 | Android；按发行页选择兼容的系统版本与 CPU 架构 |
+| 版本范围 | 截图为既有界面示例；本次未逐版本安装实测，菜单以当前发行版为准 |
+| 导入格式 | Clash/Mihomo YAML 配置或对应订阅链接 |
+| 权限 | 首次连接允许 Android VPN；后台运行受系统电池策略影响 |
+
 <a name="clash-meta-android-subscription-setup"></a>
 
 ## Clash Meta for Android 添加订阅并使用
-
-<a name="clash-meta-android-get-subscription-url"></a>
-
-### 第一步：获取订阅地址
-
-✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
-
-按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
-
-登录机场官网后台，复制 **订阅链接**。\
-⚠️ 建议**关闭浏览器自动翻译功能**，避免订阅链接被错误处理。
 
 <a name="clash-meta-android-import-subscription"></a>
 
