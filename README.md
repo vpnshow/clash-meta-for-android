@@ -12,8 +12,6 @@ Clash Meta for Android（CMFA）是使用 Mihomo 内核的 Android 客户端。�
 
 登录机场用户中心，复制 **Clash/Mihomo 格式的订阅地址**。安装 CMFA 后，可[从 URL 导入订阅配置](#clash-meta-android-import-subscription)。
 
-复制地址前可关闭浏览器自动翻译，避免链接被改写。
-
 ✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 
 按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
@@ -29,7 +27,6 @@ Clash Meta for Android（CMFA）是使用 Mihomo 内核的 Android 客户端。�
 | 核对项 | 说明 |
 | --- | --- |
 | 平台 | Android；按发行页选择兼容的系统版本与 CPU 架构 |
-| 版本范围 | 截图为既有界面示例；本次未逐版本安装实测，菜单以当前发行版为准 |
 | 导入格式 | Clash/Mihomo YAML 配置或对应订阅链接 |
 | 权限 | 首次连接允许 Android VPN；后台运行受系统电池策略影响 |
 
@@ -109,8 +106,7 @@ Clash Meta for Android（CMFA）是使用 Mihomo 内核的 Android 客户端。�
 ### 下载或更新订阅失败的常见原因
 
 1. **订阅地址错误**
-   - 请确认从机场后台复制的是最新订阅链接
-   - 订阅链接可能会被污染，需重新生成
+   - 在机场后台用复制按钮重新获取订阅链接。如果手动复制的地址被浏览器翻译改写，先切回网页原文。
 2. **流量用尽或服务到期**
    - 前往机场后台查看套餐状态
 3. **网络问题**
@@ -135,7 +131,7 @@ Clash Meta for Android（CMFA）是使用 Mihomo 内核的 Android 客户端。�
 
 按当前配置的规则顺序决定直连、代理或拒绝。**规则模式不自动等于“国内直连、国外代理”**；订阅配置、规则集、DNS 和默认规则都会影响结果。模式含义见 [Mihomo 官方全局配置](https://wiki.metacubex.one/config/general/)。
 
-访问目标网站，在连接/日志中检查命中的规则与策略组。可以短暂用全局模式作对照：全局可用而规则模式失败，优先查分流；两种都失败，再查节点、DNS 与网络。切换全局不能保证解锁流媒体。
+访问目标网站，在连接/日志中检查命中的规则与策略组。可以短暂用全局模式作对照：全局可用而规则模式失败，优先查分流；两种都失败，再查节点、DNS 与网络。
 
 <a name="clash-meta-android-direct-mode"></a>
 
